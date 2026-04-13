@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model files
+*.onnx
+*.joblib
+*.pkl
+
+# Data (optional - comment if you want to version datasets)
+data/
+datasets/
+*.csv
+*.jsonl
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# HuggingFace / cache
+.cache/
+huggingface/
+
+# Torch / ML cache
+*.pt
+*.bin
+
+# Audio (if you add later)
+*.wav
+*.mp3
+
+# Misc
+*.bak
